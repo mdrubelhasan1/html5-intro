@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Traditinal pitha Form</title>
+    <link rel="shortcut icon" href="assets/media/form.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles/nav.css">
+    <style>
+        label{
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="video.html">Video</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+   <main>
+        <section>
+            <h2>Please fill up the Form: </h2>
+            <form >
+                <label for="name">Your Name:
+                    <input id="name" type="text" placeholder="Your Name">
+                </label> 
+                <label for="email">Your Email:
+                    <input type="email" name="" id="email" placeholder="Your Email">
+                </label>
+                <label for="phone"> Your Phone:
+                    <input type="text" id="phone" placeholder="Your Phone">
+                </label>
+                <fieldset>
+                    <legend>
+                         Pick on Pitha 
+                    </legend>
+                    <label for="chotoi">
+                        <input type="radio" name="pitha" id="chitoy">Chitoy
+                    </label>
+                    <label for="vapa">
+                        <input type="radio" name="pitha" id="vapa">Vapa
+                    </label>
+                    <label for="puri">
+                        <input type="radio" name="pitha" id="puri">Puri
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>Pick One or More Vorta</legend>
+                    <label for="sorisa">
+                        <input type="checkbox" name="vorta" id="sorisa">Sorisa
+                    </label>
+                    <label for="sutki">
+                        <input type="checkbox" name="vorta" id="sutki">Sutki
+                    </label>
+                    <label for="chili">
+                        <input type="checkbox" name="vorta" id="chili">Chili
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>Special Instraction</legend>
+                    <textarea name="" id="" cols="30" rows="10"></textarea>
+                </fieldset>
+                <input type="reset" value="Reset">
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+   </main>
+   <footer>
+
+   </footer>
+</body>
+</html>
